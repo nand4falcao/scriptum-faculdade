@@ -1,8 +1,6 @@
-"""
-Scriptum - Sistema de Gerenciamento de Acervo de Livros
-Projeto desenvolvido para auxiliar funcionários de livrarias a organizar e gerenciar
-seu inventário de forma prática e eficiente.
-"""
+# UMC
+# Gerenciamento de uma biblioteca
+# Maria Fernanda Falcão de Lima
 
 from database import Database
 from ui import UI, Colors
